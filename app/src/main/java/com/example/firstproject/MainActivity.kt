@@ -17,52 +17,19 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(binding.root)
 
-        var editText1 = ""
-        var editText2 = ""
-        binding.btnSum.setOnClickListener {
-            editText1 = binding.editTextNumber1.text.toString()
-            editText2 = binding.editTextNumber2.text.toString()
+        var change=true
 
-            if (editText1 == "" || editText2 == "") {
-                binding.tvResult.text = "Not found in editText"
-            } else {
-                val result = editText1.toInt() + editText2.toInt()
-                binding.tvResult.text = result.toString()
+        binding.btnChange.setOnClickListener{
+            if( change){
+                binding.imgChangeView.setImageResource(R.mipmap.ic_image2)
+                change=false
+            }else{
+                binding.imgChangeView.setImageResource(R.drawable.imrich2)
+                change=true
             }
-        }
-        binding.btnMinus.setOnClickListener {
-            editText1 = binding.editTextNumber1.text.toString()
-            editText2 = binding.editTextNumber2.text.toString()
 
-            if (editText1 == "" || editText2 == "") {
-                binding.tvResult.text = "Not found in editText"
-            } else {
-                val result = editText1.toInt() - editText2.toInt()
-                binding.tvResult.text = result.toString()
-            }
         }
-        binding.btnMultiply.setOnClickListener {
-            editText1 = binding.editTextNumber1.text.toString()
-            editText2 = binding.editTextNumber2.text.toString()
 
-            if (editText1 == "" || editText2 == "") {
-                binding.tvResult.text = "Not found in editText"
-            } else {
-                val result = editText1.toInt() * editText2.toInt()
-                binding.tvResult.text = result.toString()
-            }
-        }
-        binding.btnDivide.setOnClickListener {
-            editText1 = binding.editTextNumber1.text.toString()
-            editText2 = binding.editTextNumber2.text.toString()
-
-            if (editText1 == "" || editText2 == "") {
-                binding.tvResult.text = "Not found in editText"
-            } else {
-                val result = editText1.toInt() / editText2.toInt()
-                binding.tvResult.text = result.toString()
-            }
-        }
     }
 }
 

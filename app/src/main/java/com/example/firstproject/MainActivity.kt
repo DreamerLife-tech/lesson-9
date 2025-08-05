@@ -18,48 +18,18 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(binding.root)
 
-        val douSound = MediaPlayer.create(this, R.raw.dou)
-        binding.btnDou.setOnClickListener {
-            douSound.start()
-        }
-
-
-        val reSound = MediaPlayer.create(this, R.raw.re)
-        binding.btnRe.setOnClickListener {
-            reSound.start()
-        }
-
-
-        val miSound = MediaPlayer.create(this, R.raw.mi)
-        binding.btnMi.setOnClickListener {
-            miSound.start()
-        }
-
-
-        val faSound = MediaPlayer.create(this, R.raw.fa)
-        binding.btnFa.setOnClickListener {
-            faSound.start()
-        }
-
-
-        val solSound = MediaPlayer.create(this, R.raw.sol)
-        binding.btnSol.setOnClickListener {
-            solSound.start()
-        }
-
-
-        val laSound = MediaPlayer.create(this, R.raw.la)
-        binding.btnLa.setOnClickListener {
-            laSound.start()
-        }
-
-
-        val siSound = MediaPlayer.create(this, R.raw.si)
-        binding.btnSi.setOnClickListener {
-            siSound.start()
-        }
-
-
-
+        // create 20 products Product(title = "Parrot", price = 100)
+        // create adapter and submit list of products
+        val list0fProduct = listOf<Product>(
+            Product("Parrot", 100),
+            Product("Apple", 200),
+            Product("Cherry", 300),
+            Product("Banana", 250),
+            Product("Orange", 400),
+            Product("Dragon Fruit", 1000)
+        )
+        val adapter=ExampleRecyclerAdapter()
+        binding.rcProduct.adapter=adapter
+        adapter.submitList(list0fProduct)
     }
 }

@@ -9,73 +9,21 @@
     android:backgroundTint="#2C2727"
     tools:context=".MainActivity">
 
-    <Button
-        android:id="@+id/btnRe"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
-        android:text="Re"
-        app:layout_constraintEnd_toEndOf="@+id/btnDou"
-        app:layout_constraintStart_toStartOf="@+id/btnDou"
-        app:layout_constraintTop_toBottomOf="@+id/btnDou" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="409dp"
+        android:layout_height="729dp"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp" />
 
-    <Button
-        android:id="@+id/btnLa"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
-        android:text="La"
-        app:layout_constraintEnd_toEndOf="@+id/btnSol"
-        app:layout_constraintStart_toStartOf="@+id/btnSol"
-        app:layout_constraintTop_toBottomOf="@+id/btnSol" />
-
-    <Button
-        android:id="@+id/btnSol"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
-        android:text="Sol"
-        app:layout_constraintEnd_toEndOf="@+id/btnFa"
-        app:layout_constraintStart_toStartOf="@+id/btnFa"
-        app:layout_constraintTop_toBottomOf="@+id/btnFa" />
-
-    <Button
-        android:id="@+id/btnMi"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
-        android:text="Mi"
-        app:layout_constraintEnd_toEndOf="@+id/btnRe"
-        app:layout_constraintStart_toStartOf="@+id/btnRe"
-        app:layout_constraintTop_toBottomOf="@+id/btnRe" />
-
-    <Button
-        android:id="@+id/btnSi"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
-        android:text="Si"
-        app:layout_constraintEnd_toEndOf="@+id/btnLa"
-        app:layout_constraintStart_toStartOf="@+id/btnLa"
-        app:layout_constraintTop_toBottomOf="@+id/btnLa" />
-
-    <Button
-        android:id="@+id/btnDou"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Dou"
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rcProduct"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
-
-    <Button
-        android:id="@+id/btnFa"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
-        android:text="Fa"
-        app:layout_constraintEnd_toEndOf="@+id/btnMi"
-        app:layout_constraintStart_toStartOf="@+id/btnMi"
-        app:layout_constraintTop_toBottomOf="@+id/btnMi" />
-
 </androidx.constraintlayout.widget.ConstraintLayout>

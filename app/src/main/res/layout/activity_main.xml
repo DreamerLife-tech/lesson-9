@@ -6,24 +6,53 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#101010"
-    android:backgroundTint="#2C2727"
-    tools:context=".MainActivity">
+    android:backgroundTint="#FFFFFF"
+    tools:context=".MainActivity" >
 
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/recyclerView"
-        android:layout_width="409dp"
-        android:layout_height="729dp"
-        tools:layout_editor_absoluteX="1dp"
-        tools:layout_editor_absoluteY="1dp" />
-
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rcProduct"
+    <FrameLayout
+        android:id="@+id/tvPlaceForFragment"
         android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:orientation="vertical"
-        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        android:layout_height="500dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="1dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+    </FrameLayout>
+
+    <Button
+        android:id="@+id/btnShowFragmentFirst"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Show First Fragment"
+        app:layout_constraintBottom_toTopOf="@+id/tvPlaceForFragment"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.469"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.181" />
+
+    <Button
+        android:id="@+id/btnRemoveFragment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Remove Fragment"
+        app:layout_constraintBottom_toBottomOf="@+id/tvPlaceForFragment"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnShowFragmentFirst" />
+
+    <Button
+        android:id="@+id/btnShowFragmentSecond"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="Show Second Fragment"
+        app:layout_constraintBottom_toTopOf="@+id/btnRemoveFragment"
+        app:layout_constraintEnd_toEndOf="@+id/btnShowFragmentFirst"
+        app:layout_constraintStart_toStartOf="@+id/btnShowFragmentFirst"
+        app:layout_constraintTop_toBottomOf="@+id/btnShowFragmentFirst" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>

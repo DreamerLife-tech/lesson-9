@@ -18,18 +18,20 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(binding.root)
 
-        // create 20 products Product(title = "Parrot", price = 100)
-        // create adapter and submit list of products
-        val list0fProduct = listOf<Product>(
-            Product("Parrot", 100),
-            Product("Apple", 200),
-            Product("Cherry", 300),
-            Product("Banana", 250),
-            Product("Orange", 400),
-            Product("Dragon Fruit", 1000)
-        )
-        val adapter=ExampleRecyclerAdapter()
-        binding.rcProduct.adapter=adapter
-        adapter.submitList(list0fProduct)
+        val fragment1=ExampleFirstFragment()
+        binding.btnShowFragmentFirst.setOnClickListener {
+            supportFragmentManager.beginTransaction().add(binding.tvPlaceForFragment.id, fragment1).commit()
+        }
+
+        val fragment2=ExampleSecondFragment()
+        binding.btnShowFragmentSecond.setOnClickListener {
+            supportFragmentManager.beginTransaction().replace(binding.tvPlaceForFragment.id, fragment2).commit()
+        }
+        binding.btnRemoveFragment.setOnClickListener {
+            supportFragmentManager.beginTransaction().remove(fragment1).commit()
+            supportFragmentManager.beginTransaction().remove(fragment2).commit()
+        }
+
+
     }
 }

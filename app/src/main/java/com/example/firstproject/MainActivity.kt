@@ -6,6 +6,8 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.navigation.NavController
+import androidx.navigation.fragment.NavHostFragment
 import com.example.firstproject.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
@@ -17,21 +19,8 @@ class MainActivity : AppCompatActivity() {
 
         enableEdgeToEdge()
         setContentView(binding.root)
-
-        val fragment1=ExampleFirstFragment()
-        binding.btnShowFragmentFirst.setOnClickListener {
-            supportFragmentManager.beginTransaction().add(binding.tvPlaceForFragment.id, fragment1).commit()
-        }
-
-        val fragment2=ExampleSecondFragment()
-        binding.btnShowFragmentSecond.setOnClickListener {
-            supportFragmentManager.beginTransaction().replace(binding.tvPlaceForFragment.id, fragment2).commit()
-        }
-        binding.btnRemoveFragment.setOnClickListener {
-            supportFragmentManager.beginTransaction().remove(fragment1).commit()
-            supportFragmentManager.beginTransaction().remove(fragment2).commit()
-        }
-
+        supportFragmentManager.findFragmentById(R.id.tvPlaceForNavComponent) as NavHostFragment
 
     }
 }
+

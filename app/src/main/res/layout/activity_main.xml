@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
@@ -9,50 +10,20 @@
     android:backgroundTint="#FFFFFF"
     tools:context=".MainActivity" >
 
-    <FrameLayout
-        android:id="@+id/tvPlaceForFragment"
-        android:layout_width="0dp"
-        android:layout_height="500dp"
-        android:layout_marginStart="1dp"
-        android:layout_marginEnd="1dp"
-        android:layout_marginBottom="1dp"
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/tvPlaceForNavComponent"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:defaultNavHost="true"
+        app:layout_constraintBottom_toBottom0f="parent"
         app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEnd0f="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent">
-
-    </FrameLayout>
-
-    <Button
-        android:id="@+id/btnShowFragmentFirst"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Show First Fragment"
-        app:layout_constraintBottom_toTopOf="@+id/tvPlaceForFragment"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.469"
+        app:layout_constraintStart_toStart0f="parent"
         app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTop0f="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.181" />
-
-    <Button
-        android:id="@+id/btnRemoveFragment"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Remove Fragment"
-        app:layout_constraintBottom_toBottomOf="@+id/tvPlaceForFragment"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btnShowFragmentFirst" />
-
-    <Button
-        android:id="@+id/btnShowFragmentSecond"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="15dp"
-        android:text="Show Second Fragment"
-        app:layout_constraintBottom_toTopOf="@+id/btnRemoveFragment"
-        app:layout_constraintEnd_toEndOf="@+id/btnShowFragmentFirst"
-        app:layout_constraintStart_toStartOf="@+id/btnShowFragmentFirst"
-        app:layout_constraintTop_toBottomOf="@+id/btnShowFragmentFirst" />
+        app:navGraph="@navigation/nav_graph" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

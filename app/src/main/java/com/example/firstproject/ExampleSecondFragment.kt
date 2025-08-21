@@ -22,7 +22,7 @@ class ExampleSecondFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
         binding.button.setOnClickListener {
-            findNavController().navigate(R.id.exampleFirstFragment5)
+            findNavController().navigate(R.id.exampleFirstFragment)
         }
     }
 

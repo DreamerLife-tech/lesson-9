@@ -3,14 +3,22 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/exampleFirstFragment5">
+    app:startDestination="@id/exampleFirstFragment">
     <fragment
         android:id="@+id/exampleSecondFragment2"
         android:name="com.example.firstproject.ExampleSecondFragment"
         android:label="fragment_example_second"
-        tools:layout="@layout/fragment_example_second" />
+        tools:layout="@layout/fragment_example_second" >
+        <action
+            android:id="@+id/action_exampleSecondFragment2_to_exampleFirstFragment"
+            app:destination="@id/exampleFirstFragment" />
+    </fragment>
     <fragment
-        android:id="@+id/exampleFirstFragment5"
+        android:id="@+id/exampleFirstFragment"
         android:name="com.example.firstproject.ExampleFirstFragment"
-        android:label="ExampleFirstFragment" />
+        android:label="ExampleFirstFragment" >
+        <action
+            android:id="@+id/action_exampleFirstFragment_to_exampleSecondFragment2"
+            app:destination="@id/exampleSecondFragment2" />
+    </fragment>
 </navigation>

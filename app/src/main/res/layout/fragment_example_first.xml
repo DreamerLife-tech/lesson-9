@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -8,17 +9,14 @@
     tools:context=".ExampleSecondFragment">
 
     <TextView
-        android:id="@+id/textView"
+        android:id="@+id/textViewFact"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="302dp"
         android:text="@string/first_fragment"
-        app:layout_constraintBottom_toBottom0f="parent"
-        app:layout_constraintEnd_toEnd0f="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStart0f="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTop0f="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <Button
@@ -27,12 +25,19 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="20dp"
         android:text="@string/change_fragment"
-        app:layout_constraintEnd_toEnd0f="@+id/textView"
-        app:layout_constraintEnd_toEndOf="@+id/textView"
-        app:layout_constraintStart_toStart0f="@+id/textView"
-        app:layout_constraintStart_toStartOf="@+id/textView"
-        app:layout_constraintTop_toBottom0f="@+id/textView"
-        app:layout_constraintTop_toBottomOf="@+id/textView" />
+        app:layout_constraintEnd_toEndOf="@+id/textViewFact"
+        app:layout_constraintStart_toStartOf="@+id/textViewFact"
+        app:layout_constraintTop_toBottomOf="@+id/textViewFact" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="38dp"
+        android:text="Show Random Fact"
+        app:layout_constraintEnd_toEndOf="@+id/button"
+        app:layout_constraintStart_toStartOf="@+id/button"
+        app:layout_constraintTop_toBottomOf="@+id/button" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
